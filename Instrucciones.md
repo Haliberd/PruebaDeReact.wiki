@@ -5,7 +5,13 @@ Dado a que no este repositorio no contiene las dependencias, es necesario utiliz
 
 **npm i**
 
-dentro de la carpeta inicial y la carpeta client. Esta instrucción instalará las dependencias necesarias para el correcto funcionamiento.
+dentro de la carpeta frontend y backend. Esta instrucción instalará las dependencias necesarias para el correcto funcionamiento.
+
+En caso de que se este usando Windows para montar el servidor de backend, es necesario el usar primero la siguiente instrucción
+
+**npm install --global windows-build-tools**
+
+necesaria para hacer funcionar la librería bcrypt. En caso contrario, puede considerar el informar al equipo desarrollador para cambiar la librería bcrypt por su versión alternativa bcryptjs.
 
 La carpeta database contiene un script de MySQL, es necesario correr este script para poder cargar la BD necesaria para este proyecto.
 
